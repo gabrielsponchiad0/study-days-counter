@@ -1,0 +1,114 @@
+.app-container {
+  background-color: #000000;
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  transition: transform 0.2s ease;
+  position: relative;
+  border: 1px solid #333;
+}
+
+.app-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.title {
+  font-size: 1.2rem;
+  color: #e5e5e5;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.counter-display {
+  font-size: 6rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1;
+  margin: 1rem 0;
+  font-variant-numeric: tabular-nums;
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.btn:active {
+  transform: scale(0.9);
+}
+
+.btn-minus {
+  background-color: #333;
+  color: #ef4444;
+  border: 1px solid #444;
+}
+
+.btn-minus:hover {
+  background-color: #444;
+  box-shadow: 0 6px 8px rgba(239, 68, 68, 0.2);
+}
+
+.btn-plus {
+  background-color: #333;
+  color: #22c55e;
+  border: 1px solid #444;
+}
+
+.btn-plus:hover {
+  background-color: #444;
+  box-shadow: 0 6px 8px rgba(34, 197, 94, 0.2);
+}
+
+.reset-btn {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.2s;
+  padding: 0.5rem;
+  font-weight: 500;
+}
+
+.reset-btn:hover {
+  color: #ccc;
+}
